@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOCStart</title>
+<link rel="stylesheet" href="style.css">
+<script>
+if(!sessionStorage.getItem("loggedIn")){
+  window.location.href="login.html";
+}
+</script>
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="#about">What is SOC</a></li>
+<li><a href="#tasks">Analysis Tasks</a></li>
+<li><a href="#path">Learning Path</a></li>
+<li><a href="#tools">Tools SOC</a></li>
+<li><a href="#attacks">Types of Attacks</a></li>
+<li><a href="#resources">Resources</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h1>SOCStart</h1>
+<p>Start Your Journey as a SOC Analyst</p>
+<a class="btn" href="#about">Start Learning</a>
+</div>
+
+<section id="about">
+<h2>What is SOC?</h2>
+<p style="color:#00ccff;">It is a unit responsible for monitoring and analyzing security events within any organization, with the aim of detecting threats and responding to them quickly.</p>
+</section>
+
+<section id="tasks">
+<h2>Analysis Tasks</h2>
+<div class="cards">
+<div class="card">Monitor and analyze alerts</div>
+<div class="card">Responding to security incidents</div>
+<div class="card">Analyzing records to identify threats</div>
+<div class="card">Writing incident reports and recommendations</div>
+</div>
+</section>
+
+<section id="path">
+<h2>Learning Path</h2>
+<div class="cards">
+<div class="card">Phase 1 - Basics: Networking, Linux, Security Concepts</div>
+<div class="card">Phase 2 - SOC Fundamentals: Incident Response, Log Analysis, Alert Triage</div>
+<div class="card">Phase 3 - Tools: SIEM, IDS/IPS, EDR</div>
+<div class="card">Phase 4 - Practical Training: Labs, Report Writing, Analysis of Attacks</div>
+</div>
+</section>
+
+<section id="tools">
+<h2>Tools SOC</h2>
+<div class="cards">
+<div class="card">SIEM: Splunk, QRadar, Microsoft Sentinel</div>
+<div class="card">EDR: CrowdStrike, SentinelOne</div>
+<div class="card">IDS/IPS: Snort, Suricata</div>
+</div>
+</section>
+
+<section id="attacks">
+<h2>Common Types of Attacks</h2>
+<div class="cards">
+<div class="card">Phishing</div>
+<div class="card">Malware</div>
+<div class="card">Ransomware</div>
+<div class="card">Brute Force</div>
+<div class="card">DDoS Attacks</div>
+</div>
+</section>
+
+<section id="resources">
+<h2>Educational Resources</h2>
+<div class="cards">
+<div class="card"><a href="https://www.netacad.com/" target="_blank">Cisco Networking Academy</a></div>
+<div class="card"><a href="https://www.cybrary.it/" target="_blank">Cybrary</a></div>
+<div class="card"><a href="https://netriders.academy/" target="_blank">Netriders Academy</a></div>
+<div class="card"><a href="https://www.sans.org/" target="_blank">SANS</a></div>
+</div>
+</section>
+
+<footer>
+<p>&copy; 2026 SOCStart</p>
+</footer>
+
+</body>
+</html>
